@@ -48,7 +48,7 @@ const Categories = () => {
   }
 
   if (error) {
-    return <p className="text-sm text-red-400">Error loading categories</p>;
+    return <p className="text-sm text-red-400">Error r loading categories</p>;
   }
 
   return (
